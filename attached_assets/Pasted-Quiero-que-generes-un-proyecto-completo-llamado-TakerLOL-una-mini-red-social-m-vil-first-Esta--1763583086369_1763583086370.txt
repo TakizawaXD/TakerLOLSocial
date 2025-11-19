@@ -1,0 +1,49 @@
+Quiero que generes un proyecto completo llamado **TakerLOL**, una mini red social móvil-first. Esta red social debe funcionar como PWA, ser rápida, moderna y totalmente lista para usar en Replit. NO quiero plantillas simples: quiero un proyecto real, organizado, con carpetas limpias y arquitectura profesional.
+
+REQUISITOS GENERALES:
+- Frontend en React + Vite
+- UI con TailwindCSS
+- Backend con Firebase (Auth, Firestore, Storage)
+- Diseño 100% mobile-first, estilo red social moderna
+- PWA instalada en teléfono
+- Código limpio, modular y fácil de mantener
+- Componentes reutilizables, servicios separados y buenas prácticas
+
+FUNCIONALIDADES OBLIGATORIAS:
+1. Registro y Login (email y Google OAuth)
+2. Perfiles de usuario (avatar, username único, biografía)
+3. Crear posts con texto + imagen opcional
+4. Feed con scroll infinito
+5. Reacciones tipo “LOL” (likes)
+6. Comentarios en cada post
+7. Seguir / dejar de seguir usuarios
+8. Búsqueda de usuarios
+9. Notificaciones básicas (nuevo comentario / nuevo LOL)
+10. Subida de imágenes usando Firebase Storage
+11. Manejo de fechas, orden cronológico y paginación por cursor
+12. PWA con manifest y service-worker
+13. Validaciones y reglas de seguridad en Firestore
+
+ARQUITECTURA REQUERIDA:
+- `/src/pages` → feed, perfil, auth, post, buscar
+- `/src/components` → PostCard, NavBar, AvatarUpload, CommentBox
+- `/src/services` → firebase.js, funciones separadas por módulo
+- `/src/context` → AuthContext, UserContext
+- `/public` → manifest.json + icons PWA
+- README completo explicando instalación, despliegue y estructura
+
+DETALLES A INCLUIR:
+- Hooks personalizados (useAuth, usePost, useFollow, useUpload)
+- Manejo de estados con Context API o Zustand
+- Animaciones suaves al dar “LOL”
+- Validación de imágenes (peso máximo, extensiones válidas)
+- Manejo de errores y alertas visuales
+- Diseño minimalista, moderno y apto para teléfonos
+- Compatibilidad con Replit: permitir editar y correr el proyecto sin problemas
+- Enrutamiento con React Router
+
+ENTREGA:
+- Genera todo el proyecto completo y funcional
+- Entregar archivos en estructura lista para descargar como .zip
+- No omitir archivos
+- No resumir nada
